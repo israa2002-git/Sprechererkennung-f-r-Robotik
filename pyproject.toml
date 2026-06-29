@@ -1,0 +1,9 @@
+[project]
+name = "ast_sprechererkennung"
+version = "0.1.0"
+
+[project.scripts]
+ast-projekt = "ast_sprechererkennung.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

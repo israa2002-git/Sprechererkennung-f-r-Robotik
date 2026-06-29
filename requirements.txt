@@ -1,0 +1,15 @@
+# --- Core ---
+numpy<2.0.0
+scipy
+
+# --- Media & IO ---
+opencv-python
+pyaudio
+mediapipe==0.10.21
+
+# --- AI & Models ---
+facenet-pytorch
+
+torch
+torchaudio
+torchvision
